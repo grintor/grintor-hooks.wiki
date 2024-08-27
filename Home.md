@@ -5,4 +5,4 @@ LALALA
 
 [ramona](http://google.com)
 
-[test page](/test)
+[test page](https://github.com/grintor/grintor-hooks/wiki/test)
