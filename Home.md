@@ -4,3 +4,5 @@ LALALA
 
 
 [ramona](http://google.com)
+
+[test page](/test)
